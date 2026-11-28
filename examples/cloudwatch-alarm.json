@@ -1,0 +1,7 @@
+{
+  "alarm_name": "sample-app-high-5xx",
+  "service": "sample-app",
+  "metric": "HTTPCode_Target_5XX_Count",
+  "value": 42,
+  "threshold": 10
+}
