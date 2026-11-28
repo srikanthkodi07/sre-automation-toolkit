@@ -1,0 +1,6 @@
+2026-11-27 09:00:01 INFO service started
+2026-11-27 09:01:12 ERROR database connection timeout after 30s
+2026-11-27 09:01:13 ERROR database connection timeout after 30s
+2026-11-27 09:02:40 INFO retrying database connection
+2026-11-27 09:05:00 ERROR upstream service returned 503
+2026-11-27 10:00:00 INFO health check ok
